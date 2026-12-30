@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.ico binary
+*.lab -text
+Example/lab_state.txt -text
+
